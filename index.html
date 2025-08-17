@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Height Converter</title>
+</head>
+<body>
+    <div class="main-panel">
+        
+        <div class="title-block">
+            <H1 class="main-title">Height Converter</H1>
+        </div>
+        
+        <div class="items-holder">
+            
+            <div class="feet-units">
+                <h4 class="item-title">Feet and inches</h4>
+                <input id="ft-input" class="unit-input-box" type="number" name="feet" placeholder="feet" oninput="set_cm(this.value)">
+                <input id="in-input" class="unit-input-box" type="number" name="inches" placeholder="inches" oninput="set_cm_in(this.value)">
+            </div>
+                <h4 class="item-title">Centimetres</h4>
+                <input id="cm-input" class="unit-input-box" type="number" name="cm" placeholder="cm" oninput="set_ft_in(this.value)">
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
